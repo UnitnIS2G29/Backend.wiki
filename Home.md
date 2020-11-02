@@ -7,8 +7,11 @@ Group ID: #29
 ## Students
 
 Alessandro Visintainer
+
 Gabriele Stulzer
+
 Marco Zamboni
+
 Stefano Callaioli
 
 ## Resources
