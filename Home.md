@@ -17,3 +17,4 @@ Stefano Callaioli
 ## Resources
 
 [Frontend](https://github.com/UnitnIS2G29/Frontend)
+[Sprint Backlog](https://docs.google.com/spreadsheets/d/1nNzhK6h8f4vEDO8uULztOqYmhNibYZS2_T_iE_-_N_I/edit#gid=0)
