@@ -13,6 +13,9 @@
 
 ## Definition of done
 
-1. All documentation is ready
-2. Tests run without errors
-3. The related issues is closed
+1. Code is adequately commented
+2. Code is tested for accessibility
+3. Code is reviewed/tested by another member of the team
+4. Known technical debt recorded in a new card
+5. Documentation is written and reviewed
+6. Code is committed and merged into the distributed version control system
