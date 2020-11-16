@@ -4,7 +4,7 @@
 
 1. DB Documentation
 2. DB Schema Implementation
-3. Endpoint implentation
+3. Endpoint implementation
 4. Manual endpoint testing
 5. Test implementation
 6. Frontend integration
