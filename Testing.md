@@ -16,15 +16,15 @@ describe("Test tesing", () => {
   setupDB("testing");
 
   beforeEach(async () => {
-    user = new User({
+    let userObj = {
       name: "TestUser",
       email: "test@test.com",
       role: "admin",
       password: "12345678",
-    })
+    };
+    user = new User(userObj);
     user = await user.save();
-    const res = await request(app).post('/login').send({email: user.email, password: user.password});
-    token = res.body.token;
+    token = await user.generateToken();
   });
 
   test("Get endpoint", async done => {
@@ -45,4 +45,5 @@ describe("Test tesing", () => {
     expect(1).toBe(1);
   });
 })
+
 ```
