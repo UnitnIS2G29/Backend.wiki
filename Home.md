@@ -17,3 +17,5 @@ Stefano Callaioli
 
 [Sprint Backlog](https://docs.google.com/spreadsheets/d/1nNzhK6h8f4vEDO8uULztOqYmhNibYZS2_T_iE_-_N_I/edit#gid=0)
 
+[Project Board](https://github.com/UnitnIS2G29/Backend/projects/2)
+
