@@ -19,8 +19,3 @@
 4. Known technical debt recorded in a new card
 5. Documentation is written and reviewed
 6. Code is committed and merged into the distributed version control system
-
-
-## Branching strategy
-
-Gitflow
