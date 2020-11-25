@@ -8,8 +8,9 @@ Le informazioni principali sulle tecniche di sviluppo utilizzate si possono trov
 ## Sprint #1
 ### Goal Sprint #1
 Setup del progetto e sviluppo di un'applicazione funzionante ma limitata ad alcune funzionalità.
-In particolare:
-- Login
+
+In particolare si dovrebbe poter:
+- Fare login
 - Timbrare cartellino
 - Richiesta e approvazione di ppermessi di malattia/ferie
 - Usare un timer per misurare il tempo, a cui è possibile assegnare una categoria
