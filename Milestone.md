@@ -16,6 +16,7 @@ Per velocizzare la creazione delle board il processo di creazione delle issue è
 Nelle board le issue sono state chiuse quando la parte di sviluppo riguardante la issue era stata completata. La definizione di done riguarda tutta la user story.
 
 [Project Board Backend](https://github.com/UnitnIS2G29/Backend/projects/2)
+
 [Project Board Frontend](https://github.com/UnitnIS2G29/Frontend/projects/1)
 
 
