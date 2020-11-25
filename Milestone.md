@@ -59,10 +59,10 @@ Item da aggiungere al prossimo sprint:
 
 ### Sprint Demo
 
-[Link Fronted](http://is2-g29-app.herokuapp.com)
-Dati Login:
-Nome: isgroup@unitn.it
-Password: 12345678
+[Link Fronted](http://is2-g29-app.herokuapp.com)  
+Dati Login  
+Nome: isgroup@unitn.it  
+Password: 12345678  
 
 [Link Backend](http://is2-g29.herokuapp.com)
 
