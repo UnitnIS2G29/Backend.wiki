@@ -2,7 +2,7 @@
 
 ## Intro
 Le informazioni principali sulle tecniche di sviluppo utilizzate si possono trovare in:
-- [Home](Home.md)
+- [Home](https://github.com/UnitnIS2G29/Backend/wiki/Home/_edit)
 - [Workflow](https://github.com/UnitnIS2G29/Backend/wiki/Workflow)
 
 ## Sprint #1
