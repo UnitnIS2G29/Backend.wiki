@@ -28,8 +28,8 @@ Nelle board le issue sono state aggiunte in Done quando la parte di sviluppo rig
 
 
 ### Sprint
-prescrizione scrum;
 
+Problemi emersi durante il daily scrum e risoluzione:
 | Problema | Soluzione |
 | -------- | --------- |
 | Come collaborare nella realizzazione delle api | Scrittura delle api suddividendole in più file ed unirle alla fine dello sprint per il collegamento con Apiary |
