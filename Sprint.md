@@ -78,6 +78,7 @@ Cosa non ha funzionato:
 - Problemi di adattamento a gitflow.
 
 Commenti generali finali:
+
 Molto tempo è stato dedicato allo studio di come implementare il progetto (il che non è visibile nello sprint backlog).
 
 Questo perché molte delle tecniche necessarie non erano mai state usate da componenti del gruppo (Agile, OpenAPI, MongoDB, Heroku...).
