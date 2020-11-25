@@ -76,4 +76,10 @@ Cosa non ha funzionato:
 - Problemi con la definizione degli item delle userstory.
 - Problemi di adattamento a gitflow.
 
+Commenti generali finali:
+Molto tempo è stato dedicato allo studio di come implementare il progetto (il che non è visibile nello sprint backlog).
+
+Questo perché molte delle tecniche necessarie non erano mai state usate da componenti del gruppo (Agile, OpenAPI, MongoDB, Heroku...).
+
+Di conseguenza nonostante abbiamo raggiunto l'obiettivo che ci eravamo prefissati, la qualità del risultato non è quella che speravamo. Nel prossimo sprint dovremmo essere in grado di dedicare più tempo all'effettiva implementazione grazie alle conoscenze apprese durante il primo.
 
