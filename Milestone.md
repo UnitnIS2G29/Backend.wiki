@@ -35,6 +35,7 @@ Problemi emersi durante il daily scrum e risoluzione:
 | Come collaborare nella realizzazione delle api | Scrittura delle api suddividendole in più file ed unirle alla fine dello sprint per il collegamento con Apiary |
 | Inizio una settimana in ritardo per malattia di due componenti del gruppo               | Lavorato il doppio |
 | User Story Permessi Admin in sprint sbagliato  | Eliminazione della user story dallo sprint backlog corrente, la user story verrà sviluppata nel prossimo sprint|
+| Impossibile essere tutti presenti  durante le lezioni | Workshop recuperati e continuati sucessivamente |
 
 #### Organizzazione del team
 Ogni membro del team ha scelto delle user story da sviluppare e seguendo le pratiche di gitflow ha sviluppato in una feature branch apposita.
