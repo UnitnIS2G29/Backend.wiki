@@ -13,7 +13,7 @@ Setup del progetto e sviluppo di un'applicazione funzionante ma limitata ad alcu
 In particolare si dovrebbe poter:
 - Fare login
 - Timbrare cartellino
-- Richiesta e approvazione di ppermessi di malattia/ferie
+- Richiesta e approvazione di permessi di malattia/ferie
 - Usare un timer per misurare il tempo, a cui è possibile assegnare una categoria
 - Assegnare un dipartimento agli utenti
 
