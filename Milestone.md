@@ -9,11 +9,18 @@ Le informazioni principali sulle tecniche di sviluppo utilizzate si possono trov
 ### Goal Sprint #1
 Setup del progetto e sviluppo di un'applicazione funzionante ma limitata ad alcune funzionalità.
 
+In particolare si dovrebbe poter:
+- Fare login
+- Timbrare cartellino
+- Richiesta e approvazione di ppermessi di malattia/ferie
+- Usare un timer per misurare il tempo, a cui è possibile assegnare una categoria
+- Assegnare un dipartimento agli utenti
+
 ### Sprint Planning (Link allo Sprint#1 Backlog, setup project board)
 [Sprint Backlog](https://docs.google.com/spreadsheets/d/1nNzhK6h8f4vEDO8uULztOqYmhNibYZS2_T_iE_-_N_I/edit?usp=sharing)
 
 Per velocizzare la creazione delle board il processo di creazione delle issue è stato automatizzato attraverso uno script in python.
-Nelle board le issue sono state chiuse quando la parte di sviluppo riguardante la issue era stata completata. La definizione di done riguarda tutta la user story.
+Nelle board le issue sono state aggiunte in Done quando la parte di sviluppo riguardante la User Stories era stata completata. La definizione di Done riguarda tutta la user story.
 
 [Project Board Backend](https://github.com/UnitnIS2G29/Backend/projects/2)
 
@@ -26,21 +33,29 @@ prescrizione scrum;
 | Problema | Soluzione |
 | -------- | --------- |
 | Come collaborare nella realizzazione delle api | Scrittura delle api suddividendole in più file ed unirle alla fine dello sprint per il collegamento con Apiary |
-| Inizio una settimana in ritardo                | Lavorato il doppio |
+| Inizio una settimana in ritardo per malattia di due componenti del gruppo               | Lavorato il doppio |
 | User Story Permessi Admin in sprint sbagliato  | Eliminazione della user story dallo sprint backlog corrente, la user story verrà sviluppata nel prossimo sprint|
 
 #### Organizzazione del team
 Ogni membro del team ha scelto delle user story da sviluppare e seguendo le pratiche di gitflow ha sviluppato in una feature branch apposita.
-Abbiamo effettuato i daily scrum utilizzando zoom e abbiamo utilizzato telegram per discutere in verticale delle atività svolte.
+Abbiamo effettuato i daily scrum utilizzando zoom e abbiamo utilizzato telegram per discutere in verticale delle attività svolte.
 
 #### Burndown chart
 [Burndown Chart](https://docs.google.com/spreadsheets/d/1nNzhK6h8f4vEDO8uULztOqYmhNibYZS2_T_iE_-_N_I/edit?usp=sharing)
 
 #### Testing
-Per questo print i test sono stati omessi in quanto la pratiche di testing sono state spiegate pochi giorni prima della consegna ed il gruppo non ha avuto modo di implementare e testare i test.
+Per questo sprint i test sono stati fatti manualmente dai componenti del gruppo su parti di codice sviluppate dagli altri membri.
+Il testing automatico verrà implementato nello sprint #2 utilizzando Travis.
 
 ### Product backlog refinement (backlog grooming)
+
 [Product Backlog](https://docs.google.com/spreadsheets/d/1rp2jGvnZ9zhth32Yz-IE0PRcynDLJ2uPXr3bTU2lRqs/edit?usp=sharing)
+
+
+Item da aggiungere al prossimo sprint:
+- Validazione frontend della creazione di nuove richieste di permesso
+- Implementazione Travis
+- Modificare schema frontend di dipartimenti per rispecchiare quello del backend
 
 ### Sprint Demo
 
