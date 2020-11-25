@@ -1,4 +1,4 @@
-# Milestone 1
+# Sprint
 
 ## Intro
 Le informazioni principali sulle tecniche di sviluppo utilizzate si possono trovare in:
