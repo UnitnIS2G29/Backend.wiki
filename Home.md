@@ -1,43 +1,52 @@
-## Group
+## Gruppo
 
-Group ID: #29
+ID gruppo: #29
 
-## Students
+## Studenti
 
 Alessandro Visintainer,  
 Gabriele Stulzer,  
 Marco Zamboni,  
 Stefano Callaioli
 
-## Repository organization
+## Organizzazione repository
 
-We divided the frontend and backend repositories.
-On the backend repo we have:
-- docs: where we store and track the api docs written in the openapi 2.0 standard
-- database: where we store the models for the database
-- routes: where we store the code for the endpoints
-- middlewares: where we store the files for the middlewares
-- test: where we store the test codes for the endpoints
-- utils: where we store utils functions
+Utilizziamo repository diverse per backend e frontend.
 
-On the frontend repo we have:
-- src: where we store the source code for the project
-- test: where we store the test codes for the endpoints
-- utils: where we store utils functions
-- public: where we store public assets
+Nel repository di backend la struttura è:
+- docs: documentazione delle api scritta con lo standard openapi 3.0
+- database: modelli delle page del database
+- routes: codice degli endpoint
+- middlewares: middlewares degli endpoint
+- test: codice di test degli endpoint
+- utils: script e codice di utility
 
-## Branching Strategy
+Nel repository di frontend la struttura è:
+- src: codice sorgente del progetto
+  - api: moduli per chiamare le api del backend
+  - plugins: plugins del frontend
+  - router: endpoints del frontend
+  - views: pagine e viste del frontend
+- test: test del frontend
+- utils: script e codice di utility
+- public: assets pubblici
 
-The branching strategy used is gitflow.
-We have a branch main (only for production), a branch develop (where we merge different feature) and bug and feature branches where we develop the code.
+## Strategia di branching
 
-## Resources
+La strategia di branching usata è gitflow.  
+C'è un branch main usato solo in produzione, un branch develop dove viene inserito il lavoro svolto dopo l'ultima release e infine bug e feature branches dove avviene puntualmente lo sviluppo
+
+## Risorse
+
+[Backend](https://github.com/UnitnIS2G29/Backend)
 
 [Frontend](https://github.com/UnitnIS2G29/Frontend)
 
 [Sprint Backlog](https://docs.google.com/spreadsheets/d/1nNzhK6h8f4vEDO8uULztOqYmhNibYZS2_T_iE_-_N_I)
 
-[Project Board](https://github.com/UnitnIS2G29/Backend/projects/2)
+[Project Board Backend](https://github.com/UnitnIS2G29/Backend/projects/2)
+
+[Project Board Frontend](https://github.com/UnitnIS2G29/Frontend/projects/1)
 
 [Apiary](https://app.apiary.io/unitnis2g29)
 
