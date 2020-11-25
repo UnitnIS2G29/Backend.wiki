@@ -8,6 +8,12 @@ Le informazioni principali sulle tecniche di sviluppo utilizzate si possono trov
 ## Sprint #1
 ### Goal Sprint #1
 Setup del progetto e sviluppo di un'applicazione funzionante ma limitata ad alcune funzionalità.
+In particolare:
+- Login
+- Timbrare cartellino
+- Richiesta e approvazione di ppermessi di malattia/ferie
+- Usare un timer per misurare il tempo, a cui è possibile assegnare una categoria
+- Assegnare un dipartimento agli utenti
 
 ### Sprint Planning (Link allo Sprint#1 Backlog, setup project board)
 [Sprint Backlog](https://docs.google.com/spreadsheets/d/1nNzhK6h8f4vEDO8uULztOqYmhNibYZS2_T_iE_-_N_I/edit?usp=sharing)
@@ -43,6 +49,7 @@ Il testing automatico verrà implementato nello sprint #2 utilizzando Travis.
 ### Product backlog refinement (backlog grooming)
 
 [Product Backlog](https://docs.google.com/spreadsheets/d/1rp2jGvnZ9zhth32Yz-IE0PRcynDLJ2uPXr3bTU2lRqs/edit?usp=sharing)
+
 
 Item da aggiungere al prossimo sprint:
 - Validazione frontend della creazione di nuove richieste di permesso
