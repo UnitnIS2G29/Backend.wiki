@@ -50,7 +50,7 @@ Il testing automatico verrà implementato nello sprint #2 utilizzando Travis.
 
 ### Product backlog refinement (backlog grooming)
 
-[Product Backlog](https://docs.google.com/spreadsheets/d/1rp2jGvnZ9zhth32Yz-IE0PRcynDLJ2uPXr3bTU2lRqs/edit?usp=sharing)
+[Product Backlog](https://docs.google.com/spreadsheets/d/1nNzhK6h8f4vEDO8uULztOqYmhNibYZS2_T_iE_-_N_I/edit#gid=1318178189?usp=sharing)
 
 
 Item da aggiungere al prossimo sprint:
