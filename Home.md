@@ -4,14 +4,14 @@ Group ID: #29
 
 ## Students
 
-Alessandro Visintainer,
-Gabriele Stulzer,
-Marco Zamboni,
+Alessandro Visintainer,  
+Gabriele Stulzer,  
+Marco Zamboni,  
 Stefano Callaioli
 
 ## Repository organization
 
-We divided the fronend and backend repositories.
+We divided the frontend and backend repositories.
 On the backend repo we have:
 - docs: where we store and track the api docs written in the openapi 2.0 standard
 - database: where we store the models for the database
