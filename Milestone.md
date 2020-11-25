@@ -41,6 +41,7 @@ Per questo sprint i test sono stati fatti manualmente dai componenti del gruppo 
 Il testing automatico verrà implementato nello sprint #2 utilizzando Travis.
 
 ### Product backlog refinement (backlog grooming)
+
 [Product Backlog](https://docs.google.com/spreadsheets/d/1rp2jGvnZ9zhth32Yz-IE0PRcynDLJ2uPXr3bTU2lRqs/edit?usp=sharing)
 Item da aggiungere al prossimo sprint:
 - Validazione frontend della creazione di nuove richieste di permesso
