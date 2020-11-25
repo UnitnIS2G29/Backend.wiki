@@ -75,7 +75,7 @@ Cosa ha funzionato:
 
 Cosa non ha funzionato:
 - Problemi con la definizione degli item delle userstory.
-- Problemi di adattamento a gitflow.
+- Problemi di adattamento a gitflow (alcuni errori nel merge delle branch).
 
 Commenti generali finali:
 
