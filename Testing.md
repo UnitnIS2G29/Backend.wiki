@@ -10,7 +10,7 @@ const setupDB = require("./utils/dbSetup");
 const app = require("../app");
 
 
-describe("Test tesing", () => {
+describe("<User Story> testing", () => {
   let user;
   let token;
   setupDB("testing");
@@ -27,13 +27,13 @@ describe("Test tesing", () => {
     token = await user.generateToken();
   });
 
-  test("Get endpoint", async done => {
+  test("<Method> <Endpoint> <Description>", async done => {
     await request(app).get('/test/')
       .expect(200, "Tes")
     done();
   });
 
-  test("Get login", async  done => {
+  test("<Method> <Endpoint> <Description>", async  done => {
     let res = await request(app).get('/login')
       .set("Authorization", `Bearer ${token}`)
 
@@ -41,7 +41,7 @@ describe("Test tesing", () => {
     done();
   })
 
-  test("Null", () => {
+  test("<Method> <Endpoint> <Description>", () => {
     expect(1).toBe(1);
   });
 })
