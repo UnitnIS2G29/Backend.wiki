@@ -99,7 +99,7 @@ Problemi emersi durante lo sprint:
 
 | Problema | Soluzione |
 | -------- | --------- |
-|Ci siamo trovati in difficoltà nel realizzare daily scrum in quanto sono sorti problemi di natura personale per alcuni membri dei gruppo. Quindi l'aggiornamento sullo stato di sviluppo è stato attraverso un canale Telegram.| |
+|Ci siamo trovati in difficoltà nel realizzare daily scrum in quanto sono sorti problemi di natura personale per alcuni membri dei gruppo.|L'aggiornamento sullo stato di sviluppo è stato attraverso un canale Telegram. |
 | | |
 | | |
 
