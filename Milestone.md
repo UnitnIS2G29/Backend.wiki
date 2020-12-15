@@ -96,8 +96,12 @@ Lo scopo di questo sprint è stata l'implementazione dei test per le funzionalit
 ### Sprint
 
 Problemi emersi durante lo sprint:
-- Ci siamo trovati in difficoltà nel realizzare daily scrum in quanto sono sorti problemi di natura personale per alcuni membri dei gruppo. Quindi l'aggiornamento sullo stato di sviluppo è stato attraverso un canale Telegram.
--
+
+| Problema | Soluzione |
+| -------- | --------- |
+|Ci siamo trovati in difficoltà nel realizzare daily scrum in quanto sono sorti problemi di natura personale per alcuni membri dei gruppo. Quindi l'aggiornamento sullo stato di sviluppo è stato attraverso un canale Telegram.| |
+| | |
+| | |
 
 #### Organizzazione del team
 Ogni membro del team ha preso in carico la scrittura dei test legati a delle funzionalità sviluppate da altri membri del gruppo.
