@@ -1,5 +1,5 @@
 # Architettura
-![Architettura](https://github.com/UnitnIS2G29/Backend/blob/develop/docs/Architettura.jpeg)
+![Architettura](https://raw.githubusercontent.com/UnitnIS2G29/Backend/develop/docs/Architettura.jpeg)
 
 # Sprint
 
