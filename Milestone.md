@@ -120,4 +120,18 @@ I test sono stati sviluppati utilizzando una modalità white box e sono stati in
 
 #### Sprint Retrospective
 
+Cosa ha funzionato:
+- Gli Item per le user stories sono stati definiti meglio
+- Organizzazione sprint backlog è stata più veloce ed agile
+- L'utilizzo dei tool è stato più fluido del primo sprint
+- Il tempo segnato nello Sprint Backlog è stato calcolato meglio, così da avere delle stime più accurate
+
+Cosa non ha funzionato:
+- La CI non è stata utilizzata in quanto Travis metteva in coda per ore il testing, quindi i test sono stati eseguiti in locale.
+
+
+Commenti generali finali:
+
+
+
 
