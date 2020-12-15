@@ -60,10 +60,10 @@ Item da aggiungere al prossimo sprint:
 
 ### Sprint Demo
 
-[Link Frontend](http://is2-g29-app.herokuapp.com)  
-Dati Login  
-Nome: isgroup@unitn.it  
-Password: 12345678  
+[Link Frontend](http://is2-g29-app.herokuapp.com)
+Dati Login
+Nome: isgroup@unitn.it
+Password: 12345678
 
 [Link Backend](http://is2-g29.herokuapp.com)
 
@@ -83,3 +83,21 @@ Questo perché molte delle tecniche necessarie non erano mai state usate da comp
 
 Di conseguenza nonostante abbiamo raggiunto l'obiettivo che ci eravamo prefissati, la qualità del risultato non è quella che speravamo. Nel prossimo sprint dovremmo essere in grado di dedicare più tempo all'effettiva implementazione grazie alle conoscenze apprese durante il primo.
 
+## Sprint #2
+### Goal Sprint #2
+
+### Sprint planning
+
+### Sprint
+
+#### Organizzazione del team
+
+#### Burndown Chart
+
+#### Testing
+
+#### Product Backlog
+
+#### Sprint Demo
+
+#### Sprint Retrospective
