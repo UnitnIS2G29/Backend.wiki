@@ -3,6 +3,19 @@
 
 # Sprint
 
+[Project Board Backend](https://github.com/UnitnIS2G29/Backend/projects/2)
+
+[Project Board Frontend](https://github.com/UnitnIS2G29/Frontend/projects/1)
+
+### Demo
+
+[Link Frontend](http://is2-g29-app.herokuapp.com)
+Dati Login
+Nome: isgroup@unitn.it
+Password: 12345678
+
+[Link Backend](http://is2-g29.herokuapp.com)
+
 ## Intro
 Le informazioni principali sulle tecniche di sviluppo utilizzate si possono trovare in:
 - [Home](https://github.com/UnitnIS2G29/Backend/wiki)
@@ -24,11 +37,6 @@ In particolare si dovrebbe poter:
 
 Per velocizzare la creazione delle board il processo di creazione delle issue è stato automatizzato attraverso uno script in python.
 Nelle board le issue sono state aggiunte in Done quando la parte di sviluppo riguardante la User Stories era stata completata. La definizione di Done riguarda tutta la user story.
-
-[Project Board Backend](https://github.com/UnitnIS2G29/Backend/projects/2)
-
-[Project Board Frontend](https://github.com/UnitnIS2G29/Frontend/projects/1)
-
 
 ### Sprint
 
@@ -61,15 +69,6 @@ Item da aggiungere al prossimo sprint:
 - Implementazione Travis
 - Modificare schema frontend di dipartimenti per rispecchiare quello del backend
 
-### Sprint Demo
-
-[Link Frontend](http://is2-g29-app.herokuapp.com)
-Dati Login
-Nome: isgroup@unitn.it
-Password: 12345678
-
-[Link Backend](http://is2-g29.herokuapp.com)
-
 ### Sprint Retrospective
 
 Cosa ha funzionato:
@@ -82,8 +81,6 @@ Cosa non ha funzionato:
 Commenti generali finali:
 Molto tempo è stato dedicato allo studio di come implementare il progetto (il che non è visibile nello sprint backlog).
 
-
-
 Di conseguenza nonostante abbiamo raggiunto l'obiettivo che ci eravamo prefissati, la qualità del risultato non è quella che speravamo. Nel prossimo sprint dovremmo essere in grado di dedicare più tempo all'effettiva implementazione grazie alle conoscenze apprese durante il primo.
 
 ## Sprint #2
@@ -94,10 +91,6 @@ Lo scopo di questo sprint è stata l'implementazione dei test per le funzionalit
 
 ### Sprint planning
 [#2 Sprint Backlog](https://docs.google.com/spreadsheets/d/1kshYNgz8xcCVg1Km8UG4giaiS370fYks874JoLj-4qo/edit#gid=942820698)
-
-[Project Board Backend](https://github.com/UnitnIS2G29/Backend/projects/2)
-
-[Project Board Frontend](https://github.com/UnitnIS2G29/Frontend/projects/1)
 
 ### Sprint
 
@@ -118,15 +111,7 @@ I test sono stati sviluppati utilizzando una modalità white box e sono stati in
 
 #### Product Backlog
 
-
-#### Sprint Demo
-
-[Link Frontend](http://is2-g29-app.herokuapp.com)
-Dati Login
-Nome: isgroup@unitn.it
-Password: 12345678
-
-[Link Backend](http://is2-g29.herokuapp.com)
+[Product Backlog refinement](https://docs.google.com/spreadsheets/d/1rp2jGvnZ9zhth32Yz-IE0PRcynDLJ2uPXr3bTU2lRqs/edit#gid=0)
 
 #### Sprint Retrospective
 
