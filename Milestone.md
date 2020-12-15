@@ -1,3 +1,6 @@
+# Architettura
+![Architettura](https://github.com/UnitnIS2G29/Backend/blob/develop/docs/Architettura.jpeg)
+
 # Sprint
 
 ## Intro
