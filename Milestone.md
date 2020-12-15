@@ -129,10 +129,12 @@ Cosa ha funzionato:
 
 Cosa non ha funzionato:
 - La CI non è stata utilizzata in quanto Travis metteva in coda per ore il testing, quindi i test sono stati eseguiti in locale.
+- La gestione del main nella fase di deploy, creando conflitti nella fase di merge.
 
 
 Commenti generali finali:
 
+In generale l'organizzazione dello sprint è stata efficace ed efficiente.
 
 
 
