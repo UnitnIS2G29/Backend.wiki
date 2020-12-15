@@ -61,8 +61,9 @@ Il testing automatico verrà implementato nello sprint #2 utilizzando Travis.
 
 ### Product backlog refinement (backlog grooming)
 
-[Product Backlog](https://docs.google.com/spreadsheets/d/1nNzhK6h8f4vEDO8uULztOqYmhNibYZS2_T_iE_-_N_I/edit#gid=1318178189?usp=sharing)
+[Product Backlog](https://docs.google.com/spreadsheets/d/1rp2jGvnZ9zhth32Yz-IE0PRcynDLJ2uPXr3bTU2lRqs/edit#gid=449934873)
 
+Nel product backlog refinement per questo sprint non abbiamo rimosso molte User Stories in quanto mancano le implementazioni dei test.
 
 Item da aggiungere al prossimo sprint:
 - Validazione frontend della creazione di nuove richieste di permesso
@@ -114,4 +115,5 @@ I test sono stati sviluppati utilizzando una modalità white box e sono stati in
 [Product Backlog refinement](https://docs.google.com/spreadsheets/d/1rp2jGvnZ9zhth32Yz-IE0PRcynDLJ2uPXr3bTU2lRqs/edit#gid=0)
 
 #### Sprint Retrospective
+
 
