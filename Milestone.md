@@ -100,7 +100,8 @@ Problemi emersi durante lo sprint:
 | Problema | Soluzione |
 | -------- | --------- |
 |Ci siamo trovati in difficoltà nel realizzare daily scrum in quanto sono sorti problemi di natura personale per alcuni membri dei gruppo.|L'aggiornamento sullo stato di sviluppo è stato attraverso un canale Telegram. |
-| | |
+|Io direi che io e Stefano potremmo finire e poi voi incontrollate... io alle dopo le 16 avrei altri impegni
+|Un membro del team per problemi personali ha potuto lavorare poco| Varie attività pianificate per lo sprint sono state spostate a un ipotetico sprint successivo|
 | | |
 
 #### Organizzazione del team
