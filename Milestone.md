@@ -134,7 +134,7 @@ Cosa non ha funzionato:
 
 Commenti generali finali:
 
-In generale l'organizzazione dello sprint è stata migliore della precedente e i membri del gruppo hanno sviluppato feature più velocemente grazie alle conoscenze acquisite nel primo sprint. Sono stati scritti test che non erano stati inseriti nel primo sprint per motivi di tempo e dai loro risultati abbiamo apportato miglioramenti alle API. Il lato frontend è stato rifinito ulteriormente risolvendo bug legati all'ora legale e aggiungendo limitazioni all'input per l'utente.
+In generale l'organizzazione dello sprint è stata migliore della precedente e i membri del gruppo hanno sviluppato feature più velocemente grazie alle conoscenze acquisite nel primo sprint. Sono stati scritti test che non erano stati inseriti nel primo sprint per motivi di tempo e dai loro risultati abbiamo apportato miglioramenti alle API. Il lato frontend è stato rifinito ulteriormente risolvendo bug legati all'ora legale e aggiungendo limitazioni all'input per l'utente. Nonostante i problemi riscontrati durante lo sviluppo pensiamo che il deliverable creato sia un buon miglioramento del precedente.
 
 
 
