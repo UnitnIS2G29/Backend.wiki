@@ -42,8 +42,6 @@ C'è un branch main usato solo in produzione, un branch develop dove viene inser
 
 [Frontend](https://github.com/UnitnIS2G29/Frontend)
 
-[Sprint Backlog](https://docs.google.com/spreadsheets/d/1nNzhK6h8f4vEDO8uULztOqYmhNibYZS2_T_iE_-_N_I)
-
 [Project Board Backend](https://github.com/UnitnIS2G29/Backend/projects/2)
 
 [Project Board Frontend](https://github.com/UnitnIS2G29/Frontend/projects/1)
