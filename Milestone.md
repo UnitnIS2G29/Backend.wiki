@@ -103,7 +103,7 @@ Problemi emersi durante lo sprint:
 |Un membro del team per problemi personali ha potuto lavorare poco| Varie attività pianificate per lo sprint sono state spostate a un ipotetico sprint successivo|
 
 #### Organizzazione del team
-Se possibile ogni membro del team ha preso in carico la scrittura dei test legati a delle funzionalità sviluppate da altri membri del gruppo.
+Se possibile ogni membro del team ha preso in carico la scrittura dei test legati a delle funzionalità sviluppate nello sprint precedente da altri membri del gruppo.
 
 #### Burndown Chart
 [Burndown Chart](https://docs.google.com/spreadsheets/d/1kshYNgz8xcCVg1Km8UG4giaiS370fYks874JoLj-4qo/edit#gid=283822332)
@@ -134,7 +134,7 @@ Cosa non ha funzionato:
 
 Commenti generali finali:
 
-In generale l'organizzazione dello sprint è stata efficace ed efficiente.
+In generale l'organizzazione dello sprint è stata migliore della precedente e i membri del gruppo hanno sviluppato feature più velocemente grazie alle conoscenze acquisite nel primo sprint. Sono stati scritti test che non erano stati inseriti nel primo sprint per motivi di tempo e dai loro risultati abbiamo apportato miglioramenti alle API. Il lato frontend è stato rifinito ulteriormente risolvendo bug legati all'ora legale e aggiungendo limitazioni all'input per l'utente.
 
 
 
