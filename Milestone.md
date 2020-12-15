@@ -112,11 +112,12 @@ Ogni membro del team ha preso in carico la scrittura dei test legati a delle fun
 #### Testing
 [Test cases](https://docs.google.com/spreadsheets/d/1QHsDrhRgUQULP-7FCchhIWiomKSfcbwChOmsmazrNN0/edit#gid=0)
 
-I test sono stati sviluppati utilizzando una modalità white box e sono stati incentrati maggiormente sulle unità singole. Sono stati integrati anche alcuni test di integrazione.
+I test sono stati sviluppati utilizzando una modalità white box e sono stati incentrati maggiormente sulle unità singole. Sono stati integrati anche alcuni test di sistema.
 
 #### Product Backlog
 
 [Product Backlog refinement](https://docs.google.com/spreadsheets/d/1rp2jGvnZ9zhth32Yz-IE0PRcynDLJ2uPXr3bTU2lRqs/edit#gid=0)
+I task che non siamo riusciti a completare sono stati aggiunti al backlog per un terzo sprint.
 
 #### Sprint Retrospective
 
