@@ -79,25 +79,51 @@ Cosa non ha funzionato:
 Commenti generali finali:
 Molto tempo è stato dedicato allo studio di come implementare il progetto (il che non è visibile nello sprint backlog).
 
-Questo perché molte delle tecniche necessarie non erano mai state usate da componenti del gruppo (Agile, OpenAPI, MongoDB, Heroku...).
+
 
 Di conseguenza nonostante abbiamo raggiunto l'obiettivo che ci eravamo prefissati, la qualità del risultato non è quella che speravamo. Nel prossimo sprint dovremmo essere in grado di dedicare più tempo all'effettiva implementazione grazie alle conoscenze apprese durante il primo.
 
 ## Sprint #2
+
 ### Goal Sprint #2
 
+Lo scopo di questo sprint è stata l'implementazione dei test per le funzionalità sviluppate durante il primo sprint e implementare delle funzionalità secondarie.
+
 ### Sprint planning
+[#2 Sprint Backlog](https://docs.google.com/spreadsheets/d/1kshYNgz8xcCVg1Km8UG4giaiS370fYks874JoLj-4qo/edit#gid=942820698)
+
+[Project Board Backend](https://github.com/UnitnIS2G29/Backend/projects/2)
+
+[Project Board Frontend](https://github.com/UnitnIS2G29/Frontend/projects/1)
 
 ### Sprint
 
+Problemi emersi durante lo sprint:
+- Ci siamo trovati in difficoltà nel realizzare daily scrum in quanto sono sorti problemi di natura personale per alcuni membri dei gruppo. Quindi l'aggiornamento sullo stato di sviluppo è stato attraverso un canale Telegram.
+-
+
 #### Organizzazione del team
+Ogni membro del team ha preso in carico la scrittura dei test legati a delle funzionalità sviluppate da altri membri del gruppo.
 
 #### Burndown Chart
+[Burndown Chart](https://docs.google.com/spreadsheets/d/1kshYNgz8xcCVg1Km8UG4giaiS370fYks874JoLj-4qo/edit#gid=283822332)
 
 #### Testing
+[Test cases](https://docs.google.com/spreadsheets/d/1QHsDrhRgUQULP-7FCchhIWiomKSfcbwChOmsmazrNN0/edit#gid=0)
+
+I test sono stati sviluppati utilizzando una modalità white box e sono stati incentrati maggiormente sulle unità singole. Sono stati integrati anche alcuni test di integrazione.
 
 #### Product Backlog
 
+
 #### Sprint Demo
 
+[Link Frontend](http://is2-g29-app.herokuapp.com)
+Dati Login
+Nome: isgroup@unitn.it
+Password: 12345678
+
+[Link Backend](http://is2-g29.herokuapp.com)
+
 #### Sprint Retrospective
+
