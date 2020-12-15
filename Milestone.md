@@ -117,7 +117,8 @@ I test sono stati sviluppati utilizzando una modalità white box e sono stati in
 #### Product Backlog
 
 [Product Backlog refinement](https://docs.google.com/spreadsheets/d/1rp2jGvnZ9zhth32Yz-IE0PRcynDLJ2uPXr3bTU2lRqs/edit#gid=0)
-I task che non siamo riusciti a completare sono stati aggiunti al backlog per un terzo sprint.
+
+I task che non siamo riusciti a completare sono stati aggiunti al backlog per un ipotetico terzo sprint.
 
 #### Sprint Retrospective
 
